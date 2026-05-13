@@ -1,0 +1,21 @@
+{
+  "xsappname": "tank-manager-secure-v1",
+
+  "tenant-mode": "dedicated",
+
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.TankViewer",
+      "description": "Read tanks"
+    }
+  ],
+
+  "role-templates": [
+    {
+      "name": "TankViewer",
+      "scope-references": [
+        "$XSAPPNAME.TankViewer"
+      ]
+    }
+  ]
+}

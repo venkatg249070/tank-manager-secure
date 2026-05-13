@@ -1,0 +1,13 @@
+{
+  "name": "tank-manager-secure",
+  "version": "1.0.0",
+
+  "scripts": {
+    "start": "cds run"
+  },
+
+  "dependencies": {
+    "@sap/cds": "^9",
+    "@sap/hana-client": "^2.20"
+  }
+}

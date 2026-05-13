@@ -1,0 +1,27 @@
+_schema-version: "3.3"
+
+ID: tank-manager-secure
+
+version: 1.0.0
+
+modules:
+
+  - name: tank-manager-srv
+    type: nodejs
+    path: gen/srv
+
+    requires:
+      - name: tank-xsuaa
+      - name: tank-ds-credentials
+
+resources:
+
+  - name: tank-xsuaa
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: xsuaa
+      service-plan: application
+      path: ./xs-security.json
+
+  - name: tank-ds-credentials
+    type: org.cloudfoundry.user-provided-service
